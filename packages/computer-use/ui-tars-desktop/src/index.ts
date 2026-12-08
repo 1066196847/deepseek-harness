@@ -104,8 +104,8 @@ function runInChildProcess(
       reject(new Error(message.message ?? '桌面任务失败'))
     }
 
-    child.stdout?.setEncoding('utf8')
-    child.stdout?.on('data', (chunk: string) => {
+    child.stdout.setEncoding('utf8')
+    child.stdout.on('data', (chunk: string) => {
       stdout += chunk
       let cut = stdout.indexOf('\n')
       while (cut !== -1) {
@@ -114,8 +114,8 @@ function runInChildProcess(
         cut = stdout.indexOf('\n')
       }
     })
-    child.stderr?.setEncoding('utf8')
-    child.stderr?.on('data', (chunk: string) => { stderr += chunk })
+    child.stderr.setEncoding('utf8')
+    child.stderr.on('data', (chunk: string) => { stderr += chunk })
     child.on('error', (error) => {
       if (settled) return
       settled = true
@@ -133,7 +133,7 @@ function runInChildProcess(
       }
       reject(new Error(code === 0 ? 'runner 未汇报结果' : tail || `runner 退出码 ${code}`))
     })
-    child.stdin?.end(JSON.stringify({ goal, ...config, maxLoopCount }))
+    child.stdin.end(JSON.stringify({ goal, ...config, maxLoopCount }))
   })
 }
 

@@ -17,6 +17,14 @@ Cordis 框架及其基础库以源码形式 vendored 在 [`vendor/`](../vendor/R
 | `vendor/timer/` | `@cordisjs/plugin-timer` | `@deepseek-ai/cordis-plugin-timer` | 1.1.4 | `ctx` 上随 disposal 回收的定时器 |
 | `vendor/hmr/` | `@cordisjs/plugin-hmr` | `@deepseek-ai/cordis-plugin-hmr` | 1.0.15 | 插件与配置的热替换 |
 | `vendor/logger-console/` | `@cordisjs/plugin-logger-console` | `@deepseek-ai/cordis-plugin-logger-console` | 1.0.0 | 控制台日志导出 |
+| `vendor/element/` | `@cordisjs/element` | `@deepseek-ai/cordis-element` | 0.3.0 | 元素解析与序列化 |
+| `vendor/fetch-file/` | `@cordisjs/fetch-file` | `@deepseek-ai/cordis-fetch-file` | 1.0.3 | 文件 URL 资源读取 |
+| `vendor/http/` | `@cordisjs/http` | `@deepseek-ai/cordis-plugin-http` | 1.6.0 | HTTP 与 WebSocket 客户端 |
+| `vendor/im/element/` | `@satorijs/element` | `@deepseek-ai/satori-element` | 4.0.0-alpha.0 | IM 消息元素 |
+| `vendor/im/core/` | `@satorijs/core` | `@deepseek-ai/cordis-plugin-im-core` | 5.0.0-alpha.0 | 通用 IM 运行时 |
+| `vendor/im/adapter-lark/` | `@satorijs/adapter-lark` | `@deepseek-ai/cordis-plugin-im-adapter-lark` | 4.0.0-alpha.0 | 飞书 WebSocket 适配器 |
+| `vendor/im/adapter-qq/` | `@satorijs/adapter-qq` | `@deepseek-ai/cordis-plugin-im-adapter-qq` | 5.0.0-alpha.0 | QQ 官方机器人适配器 |
+| `vendor/im/markdown/` | `@satorijs/markdown` | `@deepseek-ai/cordis-plugin-im-markdown` | 4.0.0-alpha.0 | GFM 转元素插件 |
 | `vendor/ui-tars-sdk/` | `@ui-tars/sdk` | `@deepseek-ai/ui-tars-sdk` | 1.2.3 | UI-TARS GUI-agent SDK（`GUIAgent`、模型调用、动作循环） |
 | `vendor/ui-tars-operator-nut-js/` | `@ui-tars/operator-nut-js` | `@deepseek-ai/ui-tars-operator-nut-js` | 1.2.3 | nut-js 桌面 operator（截屏、鼠标、键盘） |
 

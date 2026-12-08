@@ -10,7 +10,7 @@ English | [中文](2026-11-21-vendor-ui-tars-gui-agent.zh.md)
 
 ## Decision
 
-Vendor both packages from `bytedance/UI-TARS-desktop` at commit `460bdafc902d205463161121f96a9d1652fbea97` (the 1.2.3 release commit) into `vendor/ui-tars-sdk/` and `vendor/ui-tars-operator-nut-js/`, re-scoped to `@deepseek-ai/ui-tars-sdk` and `@deepseek-ai/ui-tars-operator-nut-js` under the existing [rescope mechanism](../../../../docs/rescope.md). The runner imports the re-scoped names; the packages build as ESM-only workspace members at Harness version 1.3.0. `@ui-tars/shared` and `@ui-tars/action-parser` stay on npm at 1.2.3 because the harness does not modify them. Every local divergence is recorded in [vendor/README.md](../../../../vendor/README.md) entry V31, and future upstream syncs follow the vendoring procedure there.
+Vendor both packages from `bytedance/UI-TARS-desktop` at commit `460bdafc902d205463161121f96a9d1652fbea97` (the 1.2.3 release commit) into `vendor/ui-tars-sdk/` and `vendor/ui-tars-operator-nut-js/`, re-scoped to `@deepseek-ai/ui-tars-sdk` and `@deepseek-ai/ui-tars-operator-nut-js` under the existing [rescope mechanism](../../../../docs/rescope.md). The runner imports the re-scoped names; the packages build as ESM-only workspace members at Harness version 1.3.0. `@ui-tars/shared` and `@ui-tars/action-parser` stay on npm at 1.2.3 because the harness does not modify them. Every local divergence is recorded in [vendor/README.md](../../../../vendor/README.md) entry P19, and future upstream syncs follow the vendoring procedure there.
 
 ## Alternatives considered
 
@@ -24,4 +24,4 @@ Vendor both packages from `bytedance/UI-TARS-desktop` at commit `460bdafc902d205
 
 ## Consequences
 
-GUIAgent source is editable at `vendor/ui-tars-sdk/src/GUIAgent.ts` and ships through the normal `build:artifacts` pipeline; the sdk's three `exports` entries (`index`, `core`, `constants`) are bundled as separate single-entry passes. The sdk declares `uuid`, which upstream imports without declaring, and the operator drops an unused `@ui-tars/shared` dependency. The third-party notices generator now discloses Apache-2.0 alongside MIT for vendored packages, and the repository's vitest lanes run the vendored upstream unit tests. Upstream syncs must re-apply V31 and keep the pinned-commit manifest current.
+GUIAgent source is editable at `vendor/ui-tars-sdk/src/GUIAgent.ts` and ships through the normal `build:artifacts` pipeline; the sdk's three `exports` entries (`index`, `core`, `constants`) are bundled as separate single-entry passes. The sdk declares `uuid`, which upstream imports without declaring, and the operator drops an unused `@ui-tars/shared` dependency. The third-party notices generator now discloses Apache-2.0 alongside MIT for vendored packages, and the repository's vitest lanes run the vendored upstream unit tests. Upstream syncs must re-apply P19 and keep the pinned-commit manifest current.

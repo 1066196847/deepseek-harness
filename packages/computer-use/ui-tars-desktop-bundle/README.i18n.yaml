@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/computer-use/ui-tars-desktop-bundle/README.md
+/:
+  en: c7069a9442851db5
+  zh: 2abc925f009b5e54
+/deepseek-ai-dsh-ui-tars-desktop-bundle:
+  en: cadf8deae5138c00
+  zh: 5b960b0c79bb0dd9
+/deepseek-ai-dsh-ui-tars-desktop-bundle/summary:
+  en: 4bf6c713377897f0
+  zh: 93b5d24534c0c620
+/deepseek-ai-dsh-ui-tars-desktop-bundle/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: aad92646e0b90ca3
+/deepseek-ai-dsh-ui-tars-desktop-bundle/use-this-package:
+  en: 42e64386f6b1c946
+  zh: 3d247b1e4c0fb014
+/deepseek-ai-dsh-ui-tars-desktop-bundle/understand-the-implementation:
+  en: fb98048d1f93fd40
+  zh: 4bd30a54df04b41f
+/deepseek-ai-dsh-ui-tars-desktop-bundle/further-exploration:
+  en: b89e16fbf7e0948d
+  zh: 96170eee2cd6bcbc
+/deepseek-ai-dsh-ui-tars-desktop-bundle/model-experience:
+  en: 664f6188ba918a3d
+  zh: 2e5ce97d9026fd24
+/deepseek-ai-dsh-ui-tars-desktop-bundle/model-experience/kv-cache-effect:
+  en: 5e831c6ae252ec4c
+  zh: 9b3ac53031412f44
+/deepseek-ai-dsh-ui-tars-desktop-bundle/known-limitations-and-deferred-work:
+  en: 7ea1c0ed356b9ca7
+  zh: ffbef9efede4b59d
+/deepseek-ai-dsh-ui-tars-desktop-bundle/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: bd8a8936229e035e

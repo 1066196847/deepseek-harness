@@ -2,7 +2,7 @@
  * Copyright (c) 2025 Bytedance, Inc. and its affiliates.
  * SPDX-License-Identifier: Apache-2.0
  */
-// Local modification (V35): Volcengine Ark Doubao-Seed GUI protocol adapter.
+// Local modification (P23): Volcengine Ark Doubao-Seed GUI protocol adapter.
 // Seed models write actions into message.content as <seed:tool_call> XML with
 // 0-1000 relative coordinates, driven by two system prompts instead of the
 // UI-TARS Thought/Action prompt. Official guide:
