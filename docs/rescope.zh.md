@@ -17,6 +17,8 @@ Cordis 框架及其基础库以源码形式 vendored 在 [`vendor/`](../vendor/R
 | `vendor/timer/` | `@cordisjs/plugin-timer` | `@deepseek-ai/cordis-plugin-timer` | 1.1.4 | `ctx` 上随 disposal 回收的定时器 |
 | `vendor/hmr/` | `@cordisjs/plugin-hmr` | `@deepseek-ai/cordis-plugin-hmr` | 1.0.15 | 插件与配置的热替换 |
 | `vendor/logger-console/` | `@cordisjs/plugin-logger-console` | `@deepseek-ai/cordis-plugin-logger-console` | 1.0.0 | 控制台日志导出 |
+| `vendor/ui-tars-sdk/` | `@ui-tars/sdk` | `@deepseek-ai/ui-tars-sdk` | 1.2.3 | UI-TARS GUI-agent SDK（`GUIAgent`、模型调用、动作循环） |
+| `vendor/ui-tars-operator-nut-js/` | `@ui-tars/operator-nut-js` | `@deepseek-ai/ui-tars-operator-nut-js` | 1.2.3 | nut-js 桌面 operator（截屏、鼠标、键盘） |
 
 子路径导出保持原路径：`@cordisjs/plugin-loader/repository` 变成 `@deepseek-ai/cordis-plugin-loader/repository`。
 

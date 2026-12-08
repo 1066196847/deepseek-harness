@@ -17,6 +17,8 @@ The Cordis framework and its foundation libraries are vendored under [`vendor/`]
 | `vendor/timer/` | `@cordisjs/plugin-timer` | `@deepseek-ai/cordis-plugin-timer` | 1.1.4 | Disposal-aware timers on `ctx` |
 | `vendor/hmr/` | `@cordisjs/plugin-hmr` | `@deepseek-ai/cordis-plugin-hmr` | 1.0.15 | Hot module replacement for plugins and config |
 | `vendor/logger-console/` | `@cordisjs/plugin-logger-console` | `@deepseek-ai/cordis-plugin-logger-console` | 1.0.0 | Console logger exporter |
+| `vendor/ui-tars-sdk/` | `@ui-tars/sdk` | `@deepseek-ai/ui-tars-sdk` | 1.2.3 | UI-TARS GUI-agent SDK (`GUIAgent`, model invocation, action loop) |
+| `vendor/ui-tars-operator-nut-js/` | `@ui-tars/operator-nut-js` | `@deepseek-ai/ui-tars-operator-nut-js` | 1.2.3 | nut-js desktop operator (screenshot, mouse, keyboard) |
 
 Subpath exports keep their path: `@cordisjs/plugin-loader/repository` becomes `@deepseek-ai/cordis-plugin-loader/repository`.
 

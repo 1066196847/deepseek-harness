@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-21-vendor-ui-tars-gui-agent.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-21-vendor-ui-tars-gui-agent.md
+/agent-note-vendored-ui-tars-guiagent-for-source-modification:
+  en: 56cadde394281d5a
+  zh: 3cd60e923bf4b1a7
+/agent-note-vendored-ui-tars-guiagent-for-source-modification/problem:
+  en: 21082c8c2f1d8773
+  zh: 652aa9ede3a45bff
+/agent-note-vendored-ui-tars-guiagent-for-source-modification/decision:
+  en: ad7cbcb925e6b798
+  zh: c70744e156d1836c
+/agent-note-vendored-ui-tars-guiagent-for-source-modification/alternatives-considered:
+  en: 462197fc1d3700bc
+  zh: 070e800e14f8d55c
+/agent-note-vendored-ui-tars-guiagent-for-source-modification/consequences:
+  en: 7383ed7d4904e24b
+  zh: 39d67f9023170bcc

@@ -372,6 +372,8 @@
     { "path": "./vendor/hmr" },
     { "path": "./packages/boot/hmr" },
     { "path": "./vendor/logger-console" },
+    { "path": "./vendor/ui-tars-sdk" },
+    { "path": "./vendor/ui-tars-operator-nut-js" },
     { "path": "./packages/util/brand" },
     { "path": "./packages/util/error" },
     { "path": "./packages/util/package-manifest" },

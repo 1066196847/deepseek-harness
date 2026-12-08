@@ -32,9 +32,10 @@
   ],
   "license": "MIT",
   "dependencies": {
+    "@computer-use/nut-js": "^4.2.0",
     "@deepseek-ai/schemastery": "workspace:~",
-    "@ui-tars/operator-nut-js": "1.2.3",
-    "@ui-tars/sdk": "1.2.3",
+    "@deepseek-ai/ui-tars-operator-nut-js": "workspace:~",
+    "@deepseek-ai/ui-tars-sdk": "workspace:~",
     "koffi": "3.1.1",
     "uuid": "9.0.1"
   },

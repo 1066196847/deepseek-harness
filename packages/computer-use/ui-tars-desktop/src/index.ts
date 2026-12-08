@@ -128,7 +128,7 @@ function runInChildProcess(
       if (signal.aborted) { reject(new Error('桌面任务已取消')); return }
       const tail = stderr.trim().split('\n').pop()
       if (code === null) {
-        reject(new Error(tail || 'runner 被信号终止；SIGBUS 通常是屏幕录制权限问题，见 ~/Library/Logs/DiagnosticReports'))
+        reject(new Error(tail || 'runner 被信号终止，崩溃详情见 ~/Library/Logs/DiagnosticReports'))
         return
       }
       reject(new Error(code === 0 ? 'runner 未汇报结果' : tail || `runner 退出码 ${code}`))
